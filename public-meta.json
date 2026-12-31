@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "staticMode": true,
+  "buildTime": "2026-12-31T09:06:29.612Z",
+  "kdf": {
+    "contentIterations": 600000
+  },
+  "readerKekSalt": "HqN0CVlEDaEpWJKXeQJKXw==",
+  "authorKekSalt": "ksloCmX1I1qk+bb8V/967Q==",
+  "authorVaultKekSalt": "woj7EWd4AxmUPzViO92vnA==",
+  "readerWrap": "6U53SZcifn4wWW/wcdGuuzz7981Ug/RqqSqZomuKqbpCO//wbiMCeQIHY9n3z9lL4M9AhOKGyzCdfvzs",
+  "authorWrap": "MAg7LGX5rnFthCUW6hDt0AVFFoJfK8DD8j0WdtAZ5zYFVgXFM7NWCfkKX5Ff5tSgT9AwGLnASwGe1SzM",
+  "authorVaultWrap": "8oaH+FOQkBk9fm3eFJL5KMaDJUBiXXH20dijvludpP5EPoUKwCv3EfM/TbaQy4yAUKzSu8W1TUXBrSzf"
+}
